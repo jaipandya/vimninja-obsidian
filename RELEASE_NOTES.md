@@ -1,4 +1,5 @@
-Reminders follow your practice. On a plan day you get one only while you're practising: nothing done yet that day,
-and the plan day before wasn't missed. If you stop, they don't nag: they come back on the second plan day you miss,
-then 5, 12 and 30 days after you last practised, then stay quiet until you practise again. If you've asked
-vimninja.com to email you when you stop, the emails take those days instead, so you're never reminded twice.
+Golf has 15 new holes, 75 in all, and a tighter par on 27 of the old ones, so a score that was under par may now be
+over it. The short holes are Warm-ups, good first holes, and from 26 December the hole of the day always has room to
+golf. After a hint or a look at par, that hole is practice until the next day (UTC): it counts for your streak, not
+your best. A quiz shows its answers in an order of its own; the right one was nearly always first. Arrow keys while
+you type, Ctrl-o and :s work more closely as they do in Vim.

@@ -22,7 +22,7 @@ Short lessons, a two-minute daily review, Vim golf, and practice on a copy of yo
 
 ---
 
-You turned on Vim key bindings in Obsidian. Then the cursor became a block, `i` started typing, `Esc` stopped, and that was most of it. VimNinja is the rest: the motions, text objects, counts, registers and macros that make editing a note faster than reaching for the mouse, learned a few minutes at a time, on a real Vim engine, without leaving your vault.
+You turned on Vim key bindings in Obsidian. Then the cursor became a block, `i` started typing, `Esc` stopped, and that was most of it. VimNinja is the rest: the motions, text objects, counts, registers and macros that make editing a note faster than reaching for the mouse, learned a few minutes at a time, without leaving your vault.
 
 ## What you get
 
@@ -40,7 +40,7 @@ Run **Practise Vim on this note** from the command palette, the editor's menu or
 
 ### Two minutes a day keeps it
 
-Each command you learn comes back for a short review just as you'd start to forget it. The status bar counts what's due. A `vimninja` code block in your daily note shows the same, with a button to start, and the side pane can keep today at a glance.
+Each command you learn comes back for a short review when it's due. The status bar counts what's due. A `vimninja` code block in your daily note shows the same, with a button to start, and the side pane can keep today at a glance.
 
 <p align="center"><img src="images/4-daily.png" alt="A daily note with VimNinja's card (3 commands are fading, Review now) and today at a glance in the side pane" width="100%"></p>
 
